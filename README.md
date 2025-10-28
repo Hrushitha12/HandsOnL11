@@ -57,7 +57,7 @@ GROUP BY "ship-state"
 ORDER BY total_revenue DESC
 LIMIT 10;
 
-![alt text](<WhatsApp Image 2025-10-28 at 12.53.08_bf4ea554.jpg>)
+<WhatsApp Image 2025-10-28 at 12.53.08_bf4ea554.jpg>
 
 ### Query 3
 
@@ -69,7 +69,7 @@ GROUP BY "ship-state"
 ORDER BY total_revenue DESC
 LIMIT 10;
 
-![alt text](<WhatsApp Image 2025-10-28 at 12.51.38_67596393.jpg>)
+<WhatsApp Image 2025-10-28 at 12.51.38_67596393.jpg>
 
 ### Query 4
 
@@ -81,7 +81,7 @@ GROUP BY "ship-state"
 ORDER BY total_revenue DESC
 LIMIT 10;
 
-![alt text](<WhatsApp Image 2025-10-28 at 12.49.40_5342e3da.jpg>)
+<WhatsApp Image 2025-10-28 at 12.49.40_5342e3da.jpg>
 
 ### Query 5
 
@@ -108,7 +108,7 @@ FROM monthly_with_growth
 ORDER BY month_start
 LIMIT 10;
 
-![alt text](<WhatsApp Image 2025-10-28 at 12.50.31_45c432bf.jpg>)
+<WhatsApp Image 2025-10-28 at 12.50.31_45c432bf.jpg>
 
 ---
 
@@ -139,4 +139,5 @@ Include the following images in the `/screenshots` folder:
 ## ✅ Author
 **Hrushitha Goud Tigulla**  
 Graduate Student – UNC Charlotte  
+
 Course: *Cloud Computing for Data Analytics*
